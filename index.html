@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Workly Sidebar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="logo-row">
+    <div class="logo" id="logoToggle">
+      <span class="logo-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9.5"/>
+          <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/>
+        </svg>
+      </span>
+      <span class="logo-text">Workly</span>
+    </div>
+    <div class="collapse-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="4" width="18" height="16" rx="3"/>
+        <path d="M9 4v16"/>
+        <path d="M15 9l-2 3 2 3" stroke-width="1.6"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="search-box">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="M21 21l-4.3-4.3"/>
+    </svg>
+    <input type="text" placeholder="Search...">
+    <span class="kbd">⌘</span>
+    <span class="kbd">F</span>
+  </div>
+
+  <nav class="nav-section">
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M3 11.5 12 4l9 7.5"/>
+        <path d="M5.5 10v9a1 1 0 0 0 1 1H10v-5.5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V20h3.5a1 1 0 0 0 1-1v-9"/>
+      </svg>
+      <span class="nav-label">Home</span>
+    </a>
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+        <path d="M13.7 21a2 2 0 0 1-3.4 0"/>
+      </svg>
+      <span class="nav-label">Notifications</span>
+    </a>
+    <a class="nav-item active selected">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4"/>
+        <path d="M8 12.3l2.5 2.5L16 9.3"/>
+      </svg>
+      <span class="nav-label">Tasks</span>
+    </a>
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+      </svg>
+      <span class="nav-label">Settings</span>
+    </a>
+  </nav>
+
+  <div class="divider"></div>
+  <div class="section-label">OTHER</div>
+
+  <nav class="nav-section">
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+        <path d="M14 3v5h5"/>
+        <path d="M9 13h6M9 17h6"/>
+      </svg>
+      <span class="nav-label">Documentation</span>
+    </a>
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M20 7H4a1 1 0 0 0-1 1v3a2 2 0 0 0 0 4v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 0 0-4V8a1 1 0 0 0-1-1z"/>
+        <path d="M12 7v13" stroke-dasharray="2 2"/>
+      </svg>
+      <span class="nav-label">Refer a Friend</span>
+    </a>
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M4 4h16v13H8l-4 4z" stroke-linejoin="round"/>
+      </svg>
+      <span class="nav-label">Inbox</span>
+    </a>
+    <a class="nav-item">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="9.5"/>
+        <path d="M9.2 9.2a2.8 2.8 0 1 1 3.6 2.7c-.9.3-1.3 1-1.3 1.8"/>
+        <path d="M12 17h.01"/>
+      </svg>
+      <span class="nav-label">Support</span>
+    </a>
+  </nav>
+
+  <div class="spacer"></div>
+
+  <div class="boost-card">
+    <div class="boost-title">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2l1.8 5.7L19.5 9l-5.7 1.8L12 16.5l-1.8-5.7L4.5 9l5.7-1.8L12 2z"/>
+      </svg>
+      <span class="boost-label">Boost with AI</span>
+    </div>
+    <div class="boost-desc">AI-powered replies, tag insights, and tools that save hours.</div>
+    <button class="upgrade-btn">Upgrade to Pro</button>
+  </div>
+
+  <div class="user-row">
+    <div class="avatar"></div>
+    <div class="user-info">
+      <div class="user-name">Nazia J.</div>
+      <div class="user-email">codewithnazia@gmail.com</div>
+    </div>
+    <div class="chevrons">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15l6-6 6 6"/></svg>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </div>
+</aside>
+
+<script>
+ const sidebar = document.querySelector('.sidebar');
+const collapseBtn = document.querySelector('.collapse-btn');
+const logoToggle = document.querySelector('.logo');
+
+
+// =========================
+// Sidebar Collapse / Expand
+// =========================
+
+collapseBtn.addEventListener('click', () => {
+    sidebar.classList.add('collapsed');
+});
+
+logoToggle.addEventListener('click', () => {
+    sidebar.classList.remove('collapsed');
+});
+
+
+// =========================
+// Navigation
+// =========================
+
+const allItems = document.querySelectorAll('.nav-item');
+
+allItems.forEach(item => {
+
+  // Hover → active effect
+  item.addEventListener('mouseenter', () => {
+
+    allItems.forEach(i => {
+      i.classList.remove('active');
+    });
+
+    item.classList.add('active');
+  });
+
+
+  // Click → selected item
+  item.addEventListener('click', () => {
+
+    allItems.forEach(i => {
+      i.classList.remove('selected');
+    });
+
+    item.classList.add('selected');
+  });
+
+});
+
+
+// =========================
+// Restore Selected Item
+// =========================
+
+sidebar.addEventListener('mouseleave', () => {
+
+  allItems.forEach(i => {
+    i.classList.remove('active');
+  });
+
+  const selected = document.querySelector('.nav-item.selected');
+
+  if (selected) {
+    selected.classList.add('active');
+  }
+
+});
+</script>
+</body>
+</html>
